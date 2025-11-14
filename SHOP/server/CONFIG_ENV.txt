@@ -1,0 +1,24 @@
+# Hướng dẫn tạo file .env
+
+1. Tạo file .env trong thư mục SHOP/server/
+2. Copy nội dung bên dưới vào file .env
+3. Thay đổi các giá trị phù hợp với máy của bạn
+
+========================================
+PORT=4000
+DB_HOST=localhost
+DB_USER=root
+DB_PASS=your_password
+DB_NAME=news_btl
+========================================
+
+Lưu ý:
+- DB_PASS: Thay "your_password" bằng mật khẩu MySQL của bạn
+- DB_NAME: Tên database (mặc định: news_btl)
+- DB_HOST: Nếu MySQL chạy trên máy khác, thay "localhost" bằng IP của máy đó
+- DB_USER: Tên user MySQL (mặc định: root)
+
+Sau khi tạo file .env, chạy:
+npm install
+npm start
+

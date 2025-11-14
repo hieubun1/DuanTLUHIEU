@@ -1,0 +1,7 @@
+/*
+ * index.css
+ * File này là file CSS toàn cục cho ứng dụng React.
+ * Nó import Tailwind CSS để cung cấp các utility classes cho styling.
+ * Mọi style chung hoặc base style khác có thể được định nghĩa ở đây.
+ */
+@import "tailwindcss";
